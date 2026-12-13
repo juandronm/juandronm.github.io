@@ -131,6 +131,7 @@ export const tr: typeof en = {
     ],
     certificatesLabel: "sertifikalar",
     certificates: [
+      { name: "TOEFL iBT · 5.0/6.0 (100/120) · CEFR C1", by: "ETS", date: "Ara 2026" },
       { name: "Claude Code 101", by: "Anthropic", date: "Haz 2026" },
       { name: "Machine Learning A-Z", by: "SuperDataScience", date: "Eyl 2025" },
       { name: "The Complete Python Pro Bootcamp", by: "London App Brewery", date: "Ağu 2025" },

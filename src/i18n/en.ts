@@ -130,6 +130,7 @@ export const en = {
     ],
     certificatesLabel: "certificates",
     certificates: [
+      { name: "TOEFL iBT · 5.0/6.0 (100/120) · CEFR C1", by: "ETS", date: "Dec 2026" },
       { name: "Claude Code 101", by: "Anthropic", date: "Jun 2026" },
       { name: "Machine Learning A-Z", by: "SuperDataScience", date: "Sep 2025" },
       { name: "The Complete Python Pro Bootcamp", by: "London App Brewery", date: "Aug 2025" },
